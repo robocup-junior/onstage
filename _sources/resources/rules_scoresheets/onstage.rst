@@ -18,7 +18,7 @@ Rules
 Scoresheets
 ^^^^^^^^^^^
 
-`Scoresheets <https://drive.google.com/file/d/1jvwE1jxAhvRmbydkWktdPckta_eg8yQ-/view?usp=sharing>`__
+`Scoresheets <https://drive.google.com/file/d/1p-eoSAR6PFwy0j_sAtShrPjzY0sAiH4X/view?usp=sharing>`__
 
 
 Previous versions
